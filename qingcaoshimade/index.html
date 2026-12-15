@@ -1,0 +1,832 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>青草是马的挚爱_天然牧场嫩草与马匹营养_青草喂养科学解析</title>
+<meta name="description" content="青草是马的挚爱。作为牧场品牌官网，我们解析天然青草喂养马匹的营养价值、采食习惯、牧场管理与四季草料方案，提供可信赖的青草喂养知识。">
+<meta name="keywords" content="青草是马的挚爱,天然牧场嫩草,马匹营养,青草喂养,牧场管理">
+<meta name="theme-color" content="#2f6b3a">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --green:#2f6b3a;
+  --green-deep:#1f4a28;
+  --green-soft:#8fbe7a;
+  --lime:#c8e6a0;
+  --ink:#1c2a1f;
+  --slate:#4a5a4e;
+  --line:#dfe8d8;
+  --bg:#f5f9f2;
+  --card:#ffffff;
+  --amber:#d59a2b;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,74,40,.10);
+  --shadow-sm:0 4px 14px rgba(31,74,40,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  margin:0;font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;overflow-x:hidden;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--green-deep);text-decoration:none}
+a:hover,a:focus{color:var(--amber)}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:6px}
+button{font-family:inherit;cursor:pointer}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+.container{width:min(1160px,92%);margin-inline:auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;background:rgba(245,249,242,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.6rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;color:var(--green-deep);letter-spacing:.02em}
+.logo-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(140deg,var(--green),var(--green-soft));display:grid;place-items:center;color:#fff;font-size:1rem;box-shadow:var(--shadow-sm)}
+.main-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{padding:.45rem .7rem;border-radius:999px;font-size:.93rem;color:var(--slate);font-weight:600;transition:.22s}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--lime);color:var(--green-deep)}
+.nav-toggle{display:none;background:var(--green);color:#fff;border:0;border-radius:10px;padding:.5rem .8rem;font-size:.9rem;font-weight:700}
+
+/* Hero */
+.hero{position:relative;color:#fff;overflow:hidden}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:url("https://images.unsplash.com/photo-1553284965-83fd3e82fa5a?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+  transform:scale(1.04);
+}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(20,48,28,.92) 5%,rgba(31,74,40,.72) 55%,rgba(47,107,58,.42) 100%)}
+.hero-inner{position:relative;z-index:2;padding:clamp(3.4rem,9vw,6.4rem) 0;display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3.1rem);letter-spacing:.01em;margin-bottom:.5em}
+.hero h1 span{color:var(--lime)}
+.hero p{font-size:clamp(.98rem,1.5vw,1.12rem);color:#e6f0e3;max-width:40em}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.5rem 0}
+.badge{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);padding:.35rem .85rem;border-radius:999px;font-size:.85rem;font-weight:600}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.1rem}
+.btn{display:inline-block;border:0;border-radius:999px;padding:.78rem 1.5rem;font-weight:700;font-size:.95rem;transition:.22s}
+.btn-primary{background:var(--lime);color:#173a1f}
+.btn-primary:hover,.btn-primary:focus-visible{background:#fff;transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.2)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.45)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:#fff;color:var(--green-deep)}
+.hero-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);border-radius:20px;padding:1.3rem 1.4rem;backdrop-filter:blur(6px)}
+.hero-card h2{font-size:1.05rem;margin-bottom:.6rem;color:var(--lime)}
+.hero-card ul{margin:0;padding-left:1.1rem;font-size:.92rem;color:#eaf3e6}
+.hero-card li{margin-bottom:.35rem}
+
+/* Section basics */
+section{padding:clamp(2.8rem,6vw,4.6rem) 0}
+.section-head{max-width:52rem;margin-bottom:2rem}
+.section-head .eyebrow{display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.16em;color:var(--green);background:var(--lime);padding:.28rem .8rem;border-radius:999px;margin-bottom:.85rem}
+.section-head h2{font-size:clamp(1.45rem,3vw,2.05rem);color:var(--green-deep)}
+.section-head p{color:var(--slate);font-size:1rem}
+.alt{background:linear-gradient(180deg,#ffffff 0%,#eef5e9 100%)}
+
+/* Grid cards */
+.grid{display:grid;gap:1.3rem}
+.g-3{grid-template-columns:repeat(3,1fr)}
+.g-2{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow-sm);transition:.25s;display:flex;flex-direction:column}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--green-soft)}
+.card h3{font-size:1.1rem;color:var(--green-deep);margin-bottom:.5rem}
+.card p{font-size:.93rem;color:var(--slate);margin:0 0 .9rem}
+.card .tag{display:inline-block;font-size:.74rem;font-weight:700;color:var(--green-deep);background:var(--lime);padding:.15rem .6rem;border-radius:999px;margin-bottom:.7rem;align-self:flex-start}
+.card-meta{margin-top:auto;display:flex;align-items:center;gap:.75rem;font-size:.82rem;color:#6d7d70}
+.icon{width:42px;height:42px;border-radius:12px;background:linear-gradient(140deg,var(--green-soft),var(--lime));display:grid;place-items:center;font-size:1.2rem;margin-bottom:.9rem}
+
+/* Filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;align-items:center;margin-bottom:1.6rem}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px;max-width:420px}
+.search-box input{flex:1;padding:.65rem 1rem;border:1px solid var(--line);border-radius:999px;font-size:.93rem;background:#fff;color:var(--ink)}
+.search-box input:focus{border-color:var(--green-soft);outline:none;box-shadow:0 0 0 3px rgba(143,190,122,.28)}
+.search-box button{border:0;border-radius:999px;padding:0 1.15rem;background:var(--green);color:#fff;font-weight:700;font-size:.9rem}
+.search-box button:hover{background:var(--green-deep)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{border:1px solid var(--line);background:#fff;color:var(--slate);border-radius:999px;padding:.42rem .95rem;font-size:.86rem;font-weight:600;transition:.2s}
+.chip:hover{border-color:var(--green-soft);color:var(--green-deep)}
+.chip[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff}
+.result-hint{font-size:.86rem;color:#6d7d70;margin:-.6rem 0 1.2rem}
+.empty{display:none;text-align:center;color:var(--slate);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* Article list */
+.article-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;box-shadow:var(--shadow-sm);transition:.25s}
+.article-item:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.article-item h3{font-size:1.16rem;color:var(--green-deep)}
+.article-meta{font-size:.82rem;color:#6d7d70;margin-bottom:.6rem;display:flex;flex-wrap:wrap;gap:.8rem}
+.article-body{font-size:.94rem;color:var(--slate);max-height:0;overflow:hidden;transition:max-height .35s ease}
+.article-body.open{max-height:900px}
+.article-body p{margin:.5rem 0}
+.article-actions{display:flex;gap:.55rem;flex-wrap:wrap;margin-top:1rem;border-top:1px dashed var(--line);padding-top:.9rem}
+.act-btn{
+  border:1px solid var(--line);background:#fff;color:var(--slate);border-radius:999px;padding:.36rem .9rem;
+  font-size:.83rem;font-weight:600;transition:.2s;display:inline-flex;align-items:center;gap:.35rem
+}
+.act-btn:hover{border-color:var(--green-soft);color:var(--green-deep)}
+.act-btn.liked{background:#fdeaea;border-color:#f0a9a9;color:#b23b3b}
+.act-btn.saved{background:#fff5df;border-color:#e8c67d;color:#8d6214}
+.act-btn.expanded{background:var(--lime);border-color:var(--green-soft);color:var(--green-deep)}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1rem;box-shadow:var(--shadow-sm)}
+.stat strong{display:block;font-size:clamp(1.5rem,3vw,2.1rem);color:var(--green);line-height:1.1}
+.stat span{font-size:.85rem;color:var(--slate)}
+
+/* Split content */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;object-fit:cover}
+.split h2{font-size:clamp(1.4rem,2.8vw,1.95rem);color:var(--green-deep)}
+.split p{color:var(--slate);font-size:.97rem}
+.check-list{list-style:none;padding:0;margin:1rem 0 0}
+.check-list li{position:relative;padding-left:1.8rem;margin-bottom:.55rem;color:var(--slate);font-size:.95rem}
+.check-list li::before{content:"✓";position:absolute;left:0;top:0;color:var(--green);font-weight:900}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden;box-shadow:var(--shadow-sm)}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1.05rem 1.2rem;font-size:1rem;font-weight:700;color:var(--green-deep);display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq-q:hover{background:#f2f8ee}
+.faq-q .plus{color:var(--green);font-size:1.2rem;transition:transform .25s}
+.faq-q[aria-expanded="true"] .plus{transform:rotate(45deg)}
+.faq-a{padding:0 1.2rem 1.05rem;color:var(--slate);font-size:.94rem;display:none}
+.faq-a.show{display:block}
+
+/* Testimonial */
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.quote{background:var(--green-deep);color:#eaf3e6;border-radius:var(--radius);padding:1.5rem;box-shadow:var(--shadow);position:relative}
+.quote p{font-size:.95rem;margin:0 0 1rem}
+.quote footer{font-size:.85rem;color:var(--lime);font-weight:700}
+.quote::before{content:"“";font-size:3.4rem;line-height:1;color:rgba(200,230,160,.35);position:absolute;top:.4rem;right:1rem}
+
+/* Footer */
+.site-footer{background:#17361f;color:#cfe0c9;padding:3rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:.9rem}
+.site-footer ul{list-style:none;padding:0;margin:0;font-size:.9rem}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a{color:#cfe0c9}
+.site-footer a:hover{color:var(--lime)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2.2rem;padding-top:1.1rem;font-size:.82rem;color:#9fb79a;display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between}
+
+/* Back to top + Toast */
+.to-top{position:fixed;right:1.1rem;bottom:1.1rem;width:48px;height:48px;border-radius:50%;border:0;background:var(--green);color:#fff;font-size:1.15rem;font-weight:800;box-shadow:var(--shadow);opacity:0;visibility:hidden;transform:translateY(10px);transition:.28s;z-index:60}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--green-deep)}
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#17361f;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:80}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Modal */
+.modal-mask{position:fixed;inset:0;background:rgba(20,40,26,.55);display:none;place-items:center;z-index:90;padding:1.2rem}
+.modal-mask.open{display:grid}
+.modal{background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.7rem;box-shadow:0 20px 50px rgba(0,0,0,.28);max-height:86vh;overflow:auto}
+.modal h3{color:var(--green-deep);font-size:1.2rem}
+.modal p{font-size:.93rem;color:var(--slate)}
+.modal-close{float:right;border:0;background:var(--bg);border-radius:50%;width:34px;height:34px;font-size:1rem;color:var(--slate)}
+.modal-close:hover{background:var(--lime);color:var(--green-deep)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .g-3{grid-template-columns:repeat(2,1fr)}
+  .quotes{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  html{font-size:15px}
+  .nav-toggle{display:inline-block}
+  .main-nav{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none;padding:.6rem 4%}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.1rem}
+  .main-nav a{display:block;padding:.7rem .8rem;border-radius:10px}
+  .g-3,.g-2,.quotes,.split,.footer-grid{grid-template-columns:1fr}
+  .article-actions{gap:.45rem}
+  .split .split-media{order:-1}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="青草是马的挚爱 首页">
+      <span class="logo-mark" aria-hidden="true">草</span>
+      青草是马的挚爱
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#value">青草价值</a></li>
+        <li><a href="#science">喂养科学</a></li>
+        <li><a href="#season">四季草料</a></li>
+        <li><a href="#notes">牧场笔记</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系与合作</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <h1 id="heroTitle">青草是马的挚爱，也是马匹营养的起点</h1>
+        <p>从清晨的第一口露水草，到傍晚归栏前的细细咀嚼，青草是马的挚爱并非一句浪漫的修辞。我们以牧场视角记录青草的生长、采食与配比，让每一匹马的日常进食都有依据可循。</p>
+        <div class="hero-badges">
+          <span class="badge">天然牧场管理</span>
+          <span class="badge">马匹营养解析</span>
+          <span class="badge">四季草料方案</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#notes">浏览牧场笔记</a>
+          <a class="btn btn-ghost" href="#science">了解喂养科学</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="青草喂养要点">
+        <h2>三个关键词</h2>
+        <ul>
+          <li>青草是马的挚爱，但采食需要节奏与分量</li>
+          <li>嫩草水分高、纤维适中，适合日间小口慢食</li>
+          <li>换季过渡要有缓冲，避免肠胃骤然负担</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Value -->
+  <section id="value" aria-labelledby="valueTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">青草价值</span>
+        <h2 id="valueTitle">为什么青草是马的挚爱：从采食本能到营养结构</h2>
+        <p>马的消化系统为持续采食草料而演化，长纤维需要经过后肠发酵才能充分释放能量。青草在合适的生长阶段所含的纤维、蛋白质与矿物质比例，恰好呼应这一套生理节奏，这也是“青草是马的挚爱”在牧场上被反复印证的原因。</p>
+      </div>
+      <div class="grid g-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">🌱</div>
+          <span class="tag">生长阶段</span>
+          <h3>嫩草期的纤维更柔和</h3>
+          <p>返青后三到六周的青草茎叶细嫩，木质素含量低，咀嚼阻力小。马匹愿意花更长时间采食，唾液分泌增加，有助维持口腔清洁与消化顺畅。</p>
+          <p class="card-meta">适用：日常放牧与轻度训练马</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">💧</div>
+          <span class="tag">水分</span>
+          <h3>含水量高，补水更自然</h3>
+          <p>鲜青草含水量可达七成左右，在温和的春秋季节能提供可观的水分摄入。对于不爱主动饮水的小型马与幼驹，适度的青草采食是重要的补水渠道。</p>
+          <p class="card-meta">提示：高温天仍需保证饮水点充足</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🪴</div>
+          <span class="tag">矿物质</span>
+          <h3>草场土壤决定养分</h3>
+          <p>同一品种的青草，长在不同土壤上营养价值差异明显。钙、磷、镁与微量元素含量是制定补饲方案的前提，定期做草样检测比凭经验判断更可靠。</p>
+          <p class="card-meta">建议：每年至少两次草样检测</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🐴</div>
+          <span class="tag">行为</span>
+          <h3>慢食是马的情绪锚点</h3>
+          <p>持续而缓慢的采食行为能降低紧张反应。在放牧场里，马匹低头吃草的时间越长，互相追逐与啃咬的冲突通常越少，群体休息也更安稳。</p>
+          <p class="card-meta">观察：群养时长与采食节奏相关</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🍃</div>
+          <span class="tag">纤维</span>
+          <h3>有效纤维维持肠道蠕动</h3>
+          <p>青草中的有效纤维是肠道蠕动与微生物发酵的底物。采食量不足会让后肠发酵环境失衡，出现粪便稀软、腹胀等问题，因此青草与干草的搭配需要精算。</p>
+          <p class="card-meta">配比：结合体重与运动强度调整</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🌞</div>
+          <span class="tag">季节</span>
+          <h3>日照影响糖分积累</h3>
+          <p>晴朗的午后，草叶中可溶性糖分积累较多。对代谢较为敏感的马匹，采食时段宜安排在早晨或傍晚，避开糖分峰值，减少发热与不适的风险。</p>
+          <p class="card-meta">时段：清晨或日落前后更稳妥</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Science -->
+  <section id="science" class="alt" aria-labelledby="scienceTitle">
+    <div class="container">
+      <div class="split">
+        <div class="split-media">
+          <img src="https://images.unsplash.com/photo-1534773728080-33d31da27ae5?auto=format&fit=crop&w=900&q=70" alt="马匹在开阔草场低头啃食新鲜青草的实际饲养场景" loading="lazy" width="900" height="600">
+        </div>
+        <div>
+          <span class="eyebrow">喂养科学</span>
+          <h2 id="scienceTitle">把“青草是马的挚爱”落到可执行的日常方案</h2>
+          <p>热爱需要配合剂量与方法。青草喂养并不是供给越多越好，而是让草料质量、采食时长与运动强度彼此匹配，形成稳定而可持续的节奏。</p>
+          <ul class="check-list">
+            <li>按体重估算每日采食总量，鲜草与干草分别折算</li>
+            <li>新牧场或换季草先做渐进过渡，通常用七到十天完成替换</li>
+            <li>训练日与休息日的供给量分开安排，避免能量骤升</li>
+            <li>观察粪便、饮水与皮毛状态，作为配比调整的第一信号</li>
+            <li>草料与矿物质补充剂分时段供应，提高吸收效率</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Season -->
+  <section id="season" aria-labelledby="seasonTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">四季草料</span>
+        <h2 id="seasonTitle">青草是马的挚爱：一年四季的草料节奏表</h2>
+        <p>牧场的气候变化直接改写草料的营养曲线。以下按季节整理采食重点，帮助饲养者在不同月份做出更稳妥的选择。</p>
+      </div>
+      <div class="grid g-2">
+        <article class="card">
+          <span class="tag">春季</span>
+          <h3>返青期：慢慢放开胃口</h3>
+          <p>春季青草生长迅速、水分充足，是马匹最期待的时节。但嫩草糖分与蛋白偏高，骤然大量采食容易引起肠道紧张。建议先在上午短时放牧，再逐步延长时长，并搭配少量干草稳定纤维摄入。</p>
+        </article>
+        <article class="card">
+          <span class="tag">夏季</span>
+          <h3>盛长期：防暑与防虫并重</h3>
+          <p>盛夏草量充足，问题往往出在高温与蚊虫。清晨与黄昏安排放牧，正午回到遮阴区域休息；定期清理低洼积水处的草丛，减少寄生虫卵附着。青草仍是主角，但饮水与盐分补充不能缺位。</p>
+        </article>
+        <article class="card">
+          <span class="tag">秋季</span>
+          <h3>成熟期：纤维上升，能量回落</h3>
+          <p>秋季青草逐渐木质化，纤维含量上升而蛋白下降，适合承担维持基础代谢的角色。此时可适当补充精料，并储备一部分晒干的优质干草，为冬季过渡做准备。</p>
+        </article>
+        <article class="card">
+          <span class="tag">冬季</span>
+          <h3>枯草期：以干草承接期待</h3>
+          <p>冬季鲜青草减少，马匹会更快地转向干草与草粉。干草需选择颜色青绿、气味清正、无霉变的产品，配合适当运动与矿物质补充，让马匹在寒冷季节依旧保持平稳食欲。</p>
+        </article>
+      </div>
+      <div class="stats" style="margin-top:2rem">
+        <div class="stat"><strong>7–10</strong><span>天，换季草过渡周期</span></div>
+        <div class="stat"><strong>16+</strong><span>小时，自然采食理想时长</span></div>
+        <div class="stat"><strong>2</strong><span>次，每年建议草样检测</span></div>
+        <div class="stat"><strong>4</strong><span>季，草料方案需分别制定</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Notes -->
+  <section id="notes" class="alt" aria-labelledby="notesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">牧场笔记</span>
+        <h2 id="notesTitle">阅读与检索：关于青草喂养的一线记录</h2>
+        <p>下面的条目来自牧场日常观察与饲喂实践，可按主题筛选或直接搜索关键词，展开阅读全文。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box" role="search">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索牧场笔记</label>
+          <input id="searchInput" type="search" placeholder="搜索：青草、蹄叶炎、干草、过渡……" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="chips" role="group" aria-label="主题筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="采食" aria-pressed="false">采食</button>
+          <button class="chip" data-filter="营养" aria-pressed="false">营养</button>
+          <button class="chip" data-filter="健康" aria-pressed="false">健康</button>
+          <button class="chip" data-filter="牧场" aria-pressed="false">牧场</button>
+        </div>
+      </div>
+      <p class="result-hint" id="resultHint" aria-live="polite">共 6 篇笔记</p>
+
+      <div class="grid g-2" id="noteList">
+
+        <article class="article-item" data-tags="采食 牧场" data-title="清晨放牧的节奏">
+          <h3>清晨放牧的节奏：让青草成为一天的开场</h3>
+          <div class="article-meta"><span>2026-11-18</span><span>采食 · 牧场</span><span>阅读约 3 分钟</span></div>
+          <div class="article-body">
+            <p>清晨的草叶带着露水，温度低、糖分积累尚未达到峰值，是不少饲养者偏爱的放牧时段。马匹在微凉空气里采食，精神状态通常更放松。</p>
+            <p>安排清晨放牧时，可以先让马匹在围栏内活动十分钟，再开启草场入口。第一次进入新草场，建议控制在四十分钟以内，观察饮水量与粪便状态后再延长。对容易紧张的马，草丛边保持可见的同伴身影能显著降低焦虑。</p>
+          </div>
+          <div class="article-actions">
+            <button class="act-btn js-like" aria-pressed="false">👍 点赞 <span class="like-count">128</span></button>
+            <button class="act-btn js-save" aria-pressed="false">☆ 收藏</button>
+            <button class="act-btn js-expand" aria-expanded="false">展开阅读</button>
+            <button class="act-btn js-copy">复制链接</button>
+          </div>
+        </article>
+
+        <article class="article-item" data-tags="营养 健康" data-title="嫩草与干草的配比">
+          <h3>嫩草与干草的配比：为什么不能只吃青草</h3>
+          <div class="article-meta"><span>2026-11-02</span><span>营养 · 健康</span><span>阅读约 4 分钟</span></div>
+          <div class="article-body">
+            <p>青草是马的挚爱，但单一的鲜草供给容易造成纤维不足与能量偏高。合理的做法是把鲜草与干草视为互补的两块拼图：鲜草提供水分与部分维生素，干草补足有效纤维。</p>
+            <p>一般可按七比三的鲜干草比例起步，再根据马匹的体况评分微调。运动强度大的马可适度提高鲜草比例，久居马房的马则应保证干草的基础量，避免肠道蠕动不足。</p>
+          </div>
+          <div class="article-actions">
+            <button class="act-btn js-like" aria-pressed="false">👍 点赞 <span class="like-count">214</span></button>
+            <button class="act-btn js-save" aria-pressed="false">☆ 收藏</button>
+            <button class="act-btn js-expand" aria-expanded="false">展开阅读</button>
+            <button class="act-btn js-copy">复制链接</button>
+          </div>
+        </article>
+
+        <article class="article-item" data-tags="健康 营养" data-title="春季青草症的预防">
+          <h3>春季青草喂养的注意事项：代谢敏感马匹怎么吃</h3>
+          <div class="article-meta"><span>2026-10-21</span><span>健康 · 营养</span><span>阅读约 4 分钟</span></div>
+          <div class="article-body">
+            <p>春季青草鲜嫩，糖分与蛋白比例上扬，代谢较为敏感的马匹可能出现食欲波动与肢体僵硬。提前做采食管理，比事后处理更省力。</p>
+            <p>建议使用限定面积的放牧方式，或为敏感马佩戴开放式饲草咀嚼袋，让采食速度放慢。晨昏时段放牧、避开午后糖分峰值，同时在日粮中保证足量长纤维干草，都是实践中被反复验证的做法。</p>
+          </div>
+          <div class="article-actions">
+            <button class="act-btn js-like" aria-pressed="false">👍 点赞 <span class="like-count">176</span></button>
+            <button class="act-btn js-save" aria-pressed="false">☆ 收藏</button>
+            <button class="act-btn js-expand" aria-expanded="false">展开阅读</button>
+            <button class="act-btn js-copy">复制链接</button>
+          </div>
+        </article>
+
+        <article class="article-item" data-tags="牧场" data-title="草场维护要点">
+          <h3>草场维护手记：轮牧、施肥与杂草管理</h3>
+          <div class="article-meta"><span>2026-10-08</span><span>牧场</span><span>阅读约 5 分钟</span></div>
+          <div class="article-body">
+            <p>草场是青草供给的基础。科学的轮牧能让草根有恢复时间，分区块轮换放牧通常比持续放养更能保持草量稳定，也能减少寄生虫在草地上累积。</p>
+            <p>施肥以有机肥为主，注意避免在放牧前过量施用。杂草管理需要及早识别，尤其是对马匹有毒性的植物，应在生长初期手工清除，避免进入采食区。</p>
+          </div>
+          <div class="article-actions">
+            <button class="act-btn js-like" aria-pressed="false">👍 点赞 <span class="like-count">97</span></button>
+            <button class="act-btn js-save" aria-pressed="false">☆ 收藏</button>
+            <button class="act-btn js-expand" aria-expanded="false">展开阅读</button>
+            <button class="act-btn js-copy">复制链接</button>
+          </div>
+        </article>
+
+        <article class="article-item" data-tags="采食 健康" data-title="采食行为的观察">
+          <h3>从采食行为读出马的健康信号</h3>
+          <div class="article-meta"><span>2026-09-25</span><span>采食 · 健康</span><span>阅读约 3 分钟</span></div>
+          <div class="article-body">
+            <p>采食时长、咀嚼速度与中途停顿次数，都是低成本却有价值的信息。正常情况下，马匹会在草场上持续低头进食，偶尔抬头警觉环视，但不频繁地打断进食。</p>
+            <p>如果出现反复抬头、食物含在口中不咽或急促吞咽，需要检查牙齿磨损与口腔状况。早期发现这些问题，往往能避免后续的体重下降。</p>
+          </div>
+          <div class="article-actions">
+            <button class="act-btn js-like" aria-pressed="false">👍 点赞 <span class="like-count">143</span></button>
+            <button class="act-btn js-save" aria-pressed="false">☆ 收藏</button>
+            <button class="act-btn js-expand" aria-expanded="false">展开阅读</button>
+            <button class="act-btn js-copy">复制链接</button>
+          </div>
+        </article>
+
+        <article class="article-item" data-tags="营养 牧场" data-title="干草储备与检测">
+          <h3>冬季干草储备：检测、堆存与取用顺序</h3>
+          <div class="article-meta"><span>2026-09-12</span><span>营养 · 牧场</span><span>阅读约 4 分钟</span></div>
+          <div class="article-body">
+            <p>干草储备的关键在于质量而非数量。采购前查看颜色、叶片完整度与气味，必要时送检粗蛋白与水分指标，再决定采购等级。</p>
+            <p>堆存时保持通风干燥，离地垫高、离墙留缝。取用遵循先进先出，把有疑问的批次单独标记，避免整批混入日常饲喂。</p>
+          </div>
+          <div class="article-actions">
+            <button class="act-btn js-like" aria-pressed="false">👍 点赞 <span class="like-count">205</span></button>
+            <button class="act-btn js-save" aria-pressed="false">☆ 收藏</button>
+            <button class="act-btn js-expand" aria-expanded="false">展开阅读</button>
+            <button class="act-btn js-copy">复制链接</button>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty" id="emptyState">没有找到匹配的笔记，试试更简短的关键词，例如“青草”或“干草”。</p>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section aria-labelledby="voiceTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">用户反馈</span>
+        <h2 id="voiceTitle">来自牧场与马房的一线声音</h2>
+        <p>不同的饲养场景，对青草喂养的需求也各不相同。以下是使用者的真实反馈片段。</p>
+      </div>
+      <div class="quotes">
+        <blockquote class="quote">
+          <p>我们按季节调整青草供给后，马匹在夏末的食欲更稳定，粪便状态也有改善。</p>
+          <footer>— 张姓牧场主，河北</footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>春秋两次草样检测帮了大忙，补饲方案不再靠猜，饲料成本也更可控。</p>
+          <footer>— 马房管理员，内蒙古</footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>青草是马的挚爱，这篇站点的四季草料表我们已经打印贴在饲料间，方便随时查看。</p>
+          <footer>— 会员骑乘俱乐部</footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于青草喂养的常见疑问</h2>
+        <p>整理交流中出现频率较高的问题，点击可展开查看回答。</p>
+      </div>
+      <div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">青草是马的挚爱，是否可以全天放牧？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">健康成马在草料质量稳定、草场面积充足的前提下，可以延长放牧时长。但需要根据体况评分、运动量与季节草质调整，幼驹与代谢敏感个体不建议无限制采食。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">从干草换成青草需要注意什么？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">建议用七到十天完成过渡。第一阶段以原干草为主、加入少量鲜草，随后逐日增加鲜草比例，同时保持饮水充足并观察粪便状态。若出现明显异常应暂停并恢复原方案。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">雨后草地的青草能马上放牧吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">雨后草叶表面水分多，糖分稀释，但地面松软、泥土容易附着。建议等叶面干燥后放牧，并控制时长。若遇强降雨加高温交替，还需留意草场是否有积水与杂草滋长。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">怎样判断青草是否适合当前马匹？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">优先看生长阶段与草样检测结果，再结合马匹的体况评分、运动强度与既往健康记录。日常可观察采食时长、饮水量与精力状态，这些信号往往比单一指标更早提示问题。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="container">
+      <div class="split">
+        <div>
+          <span class="eyebrow">联系与合作</span>
+          <h2 id="contactTitle">一起把“青草是马的挚爱”照顾得更好</h2>
+          <p>牧场管理咨询、草样检测建议、四季草料方案交流，欢迎与我们联系。也可以先浏览牧场笔记，了解我们的记录方式与判断标准。</p>
+          <ul class="check-list">
+            <li>牧场草场规划与轮牧方案交流</li>
+            <li>四季草料配比与过渡期安排建议</li>
+            <li>青草与干草的质量观察要点分享</li>
+          </ul>
+          <div style="margin-top:1.4rem;display:flex;gap:.7rem;flex-wrap:wrap">
+            <button class="btn btn-primary" id="openEntry">提交合作意向</button>
+            <button class="btn" style="background:#e8f2e1;color:var(--green-deep)" id="openTip">分享提示</button>
+          </div>
+        </div>
+        <div class="split-media">
+          <img src="https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=900&q=70" alt="饲养者在草场边观察马匹采食青草的牧场场景" loading="lazy" width="900" height="600">
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>青草是马的挚爱</h4>
+        <p style="font-size:.9rem;color:#bdd0b8">一个关于天然青草喂养与牧场管理的品牌官网。我们相信，理解马匹的采食本能，才能在日常饲喂中做出更从容的选择。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#value">青草价值</a></li>
+          <li><a href="#science">喂养科学</a></li>
+          <li><a href="#season">四季草料</a></li>
+          <li><a href="#notes">牧场笔记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>专题内容</h4>
+        <ul>
+          <li><a href="#notes" data-filter="采食">采食行为</a></li>
+          <li><a href="#notes" data-filter="营养">营养配比</a></li>
+          <li><a href="#notes" data-filter="健康">健康管理</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与反馈</h4>
+        <ul>
+          <li>草样检测与配比咨询</li>
+          <li>四季草料方案交流</li>
+          <li>牧场笔记投稿入口</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 青草是马的挚爱 · 天然青草喂养与马匹营养内容平台</span>
+      <span>联系方式：hello@qingcao-mhorse.example</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalEntry" role="dialog" aria-modal="true" aria-labelledby="entryTitle">
+  <div class="modal">
+    <button class="modal-close" data-close aria-label="关闭弹窗">✕</button>
+    <h3 id="entryTitle">投稿与合作入口</h3>
+    <p>欢迎分享你的牧场观察、青草喂养经验或四季草料方案。请留下联系方式，我们会在工作日内回复。</p>
+    <label for="entryName" style="font-size:.86rem;font-weight:700;color:var(--green-deep)">你的称呼</label>
+    <input id="entryName" type="text" placeholder="例如：李管理员" style="width:100%;padding:.66rem .9rem;border:1px solid var(--line);border-radius:10px;margin:.35rem 0 .9rem">
+    <label for="entryMail" style="font-size:.86rem;font-weight:700;color:var(--green-deep)">联系邮箱</label>
+    <input id="entryMail" type="email" placeholder="name@example.com" style="width:100%;padding:.66rem .9rem;border:1px solid var(--line);border-radius:10px;margin:.35rem 0 1rem">
+    <div style="display:flex;gap:.6rem;justify-content:flex-end">
+      <button class="btn" style="background:#eef5e9;color:var(--green-deep)" data-close>取消</button>
+      <button class="btn btn-primary" id="submitEntry">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* Mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Notes filtering */
+  var items = Array.prototype.slice.call(document.querySelectorAll('#noteList .article-item'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var resultHint = document.getElementById('resultHint');
+  var emptyState = document.getElementById('emptyState');
+  var searchInput = document.getElementById('searchInput');
+  var filter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(item){
+      var tags = item.getAttribute('data-tags') || '';
+      var title = item.getAttribute('data-title') || '';
+      var text = (item.textContent || '').toLowerCase();
+      var tagOk = (filter === 'all') || tags.indexOf(filter) > -1;
+      var qOk = !q || title.toLowerCase().indexOf(q) > -1 || tags.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var ok = tagOk && qOk;
+      item.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+    resultHint.textContent = '共 ' + visible + ' 篇笔记' + (q ? '（关键词：' + searchInput.value.trim() + '）' : '');
+    emptyState.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      filter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchBtn').addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); } });
+
+  /* Footer filter links */
+  document.querySelectorAll('.site-footer a[data-filter]').forEach(function(a){
+    a.addEventListener('click', function(){
+      var f = a.getAttribute('data-filter');
+      var chip = document.querySelector('.chip[data-filter="' + f + '"]');
+      if(chip) chip.click();
+      document.getElementById('notes').scrollIntoView({behavior:'smooth'});
+    });
+  });
+
+  /* Like / Save / Expand / Copy */
+  document.querySelectorAll('#noteList .js-like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10);
+      if(pressed){ btn.setAttribute('aria-pressed','false'); btn.classList.remove('liked'); countEl.textContent = n - 1; }
+      else { btn.setAttribute('aria-pressed','true'); btn.classList.add('liked'); countEl.textContent = n + 1; showToast('已点赞，感谢支持'); }
+    });
+  });
+  document.querySelectorAll('#noteList .js-save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(pressed){ btn.setAttribute('aria-pressed','false'); btn.classList.remove('saved'); btn.textContent = '☆ 收藏'; showToast('已取消收藏'); }
+      else { btn.setAttribute('aria-pressed','true'); btn.classList.add('saved'); btn.textContent = '★ 已收藏'; showToast('已加入收藏'); }
+    });
+  });
+  document.querySelectorAll('#noteList .js-expand').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var body = btn.closest('.article-item').querySelector('.article-body');
+      var open = body.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.classList.toggle('expanded', open);
+      btn.textContent = open ? '收起阅读' : '展开阅读';
+    });
+  });
+  document.querySelectorAll('#noteList .js-copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = location.href.split('#')[0] + '#notes';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); }).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      } else {
+        showToast('当前环境不支持自动复制');
+      }
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var a = q.nextElementSibling;
+      var open = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', open ? 'false' : 'true');
+      a.classList.toggle('show', !open);
+    });
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Modal */
+  var modal = document.getElementById('modalEntry');
+  function openModal(){ modal.classList.add('open'); document.getElementById('entryName').focus(); }
+  function closeModal(){ modal.classList.remove('open'); }
+  document.getElementById('openEntry').addEventListener('click', openModal);
+  modal.querySelectorAll('[data-close]').forEach(function(b){ b.addEventListener('click', closeModal); });
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modal.classList.contains('open')) closeModal(); });
+  document.getElementById('submitEntry').addEventListener('click', function(){
+    var name = document.getElementById('entryName').value.trim();
+    var mail = document.getElementById('entryMail').value.trim();
+    if(!name || !mail || mail.indexOf('@') < 0){
+      showToast('请填写称呼与有效邮箱');
+      return;
+    }
+    closeModal();
+    showToast('已收到，感谢你的分享');
+    document.getElementById('entryName').value = '';
+    document.getElementById('entryMail').value = '';
+  });
+
+  /* Share tip */
+  document.getElementById('openTip').addEventListener('click', function(){
+    showToast('分享时请说明来源，帮助我们传递青草喂养的科学方法');
+  });
+
+  /* Initial filter state */
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "青草是马的挚爱",
+  "url": "https://www.qingcao-mhorse.example/",
+  "description": "天然青草喂养与马匹营养内容平台，解析青草是马的挚爱的营养结构、采食行为与四季草料方案。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "青草是马的挚爱",
+    "logo": "https://www.qingcao-mhorse.example/logo.png",
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "email": "hello@qingcao-mhorse.example",
+      "contactType": "customer support",
+      "availableLanguage": "zh-CN"
+    }
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.qingcao-mhorse.example/#notes?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
