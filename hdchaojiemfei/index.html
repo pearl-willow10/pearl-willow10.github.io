@@ -1,0 +1,773 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>hd超级em肥耈计_hd超级em肥耈计方案_肥耈计量化评估</title>
+<meta name="description" content="hd超级em肥耈计官网：解析hd超级em肥耈计指标结构、计算口径与应用场景，提供肥耈计量化评估、参数对照与常见问题解答。">
+<meta name="keywords" content="hd超级em肥耈计,肥耈计,hd超级em,肥耈计量化评估,肥耈计指标">
+<meta property="og:title" content="hd超级em肥耈计_肥耈计量化评估">
+<meta property="og:description" content="hd超级em肥耈计官方站点，系统介绍指标构成、计算逻辑、应用场景与参数对照。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "hd超级em肥耈计",
+  "alternateName": "肥耈计量化评估",
+  "description": "hd超级em肥耈计指标解析、参数对照与量化评估平台",
+  "inLanguage": "zh-CN",
+  "url": "https://example.com/hd-super-em-feigouji/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "hd超级em肥耈计"
+  }
+}
+</script>
+<style>
+:root{
+  --primary:#1f6f8b;
+  --primary-dark:#12495c;
+  --primary-light:#e6f2f6;
+  --accent:#e8743b;
+  --accent-soft:#fdece3;
+  --ink:#12212b;
+  --ink-soft:#4a5b66;
+  --line:#d6e2e8;
+  --bg:#f6fafc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(18,33,43,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.9rem + .2vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--primary);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.wrap{width:min(1180px,94vw);margin:0 auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,250,252,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.logo{font-size:clamp(1.05rem,1rem + .6vw,1.35rem);font-weight:800;letter-spacing:.5px;color:var(--primary-dark);}
+.logo span{color:var(--accent);}
+.nav-toggle{
+  display:none;background:var(--primary);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.9rem;cursor:pointer;
+}
+.site-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;}
+.site-nav a{
+  display:block;padding:.45rem .8rem;border-radius:8px;color:var(--ink-soft);
+  font-weight:600;font-size:.94rem;transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a:focus{background:var(--primary-light);color:var(--primary-dark);}
+.site-nav a.active{background:var(--primary);color:#fff;}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#12495c 0%,#1f6f8b 55%,#2b8ea8 100%);
+  color:#fff;padding:clamp(2.2rem,6vw,4.5rem) 0;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:52vw;height:52vw;
+  background:radial-gradient(circle,rgba(232,116,59,.35),transparent 62%);
+  border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;position:relative;z-index:1;}
+.hero h1{font-size:clamp(1.7rem,1.3rem + 2.2vw,2.7rem);line-height:1.28;margin:.2rem 0 .9rem;}
+.hero p.lead{font-size:clamp(.98rem,.95rem + .3vw,1.12rem);color:#d8ecf3;max-width:46ch;}
+.badge{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+  padding:.28rem .8rem;border-radius:999px;font-size:.8rem;letter-spacing:1px;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:10px;font-weight:700;
+  border:1.6px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover{color:#fff;transform:translateY(-2px);box-shadow:0 8px 18px rgba(232,116,59,.4);}
+.btn-ghost{border-color:rgba(255,255,255,.6);color:#fff;}
+.btn-ghost:hover{color:#fff;background:rgba(255,255,255,.14);}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);
+  border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1rem;margin:0 0 .7rem;letter-spacing:.5px;color:#ffe4d1;}
+.metric-row{display:flex;justify-content:space-between;gap:1rem;padding:.5rem 0;border-bottom:1px dashed rgba(255,255,255,.25);font-size:.92rem;}
+.metric-row:last-child{border-bottom:0;}
+.metric-row b{color:#fff;font-weight:700;}
+
+/* generic sections */
+section{padding:clamp(2.2rem,5vw,4rem) 0;}
+.section-head{max-width:66ch;margin-bottom:1.8rem;}
+.section-head h2{font-size:clamp(1.3rem,1.1rem + 1.1vw,1.9rem);margin:.2rem 0 .6rem;line-height:1.35;}
+.section-head p{color:var(--ink-soft);margin:0;}
+.eyebrow{color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:2px;text-transform:uppercase;}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start;}
+.about-list{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.7rem;}
+.about-list li{background:var(--card);border-left:4px solid var(--primary);border-radius:10px;padding:.8rem 1rem;box-shadow:var(--shadow);}
+.about-list b{color:var(--primary-dark);}
+.figure-card{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);background:#fff;}
+.figure-card figcaption{padding:.8rem 1rem;font-size:.86rem;color:var(--ink-soft);border-top:1px solid var(--line);}
+
+/* feature cards */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);border-color:var(--primary);box-shadow:0 14px 30px rgba(31,111,139,.16);}
+.card h3{margin:.2rem 0 .5rem;font-size:1.08rem;color:var(--primary-dark);}
+.card p{margin:0;color:var(--ink-soft);font-size:.94rem;}
+.card .tag{display:inline-block;font-size:.74rem;background:var(--primary-light);color:var(--primary-dark);padding:.15rem .55rem;border-radius:999px;font-weight:700;}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem;}
+.filter-bar input[type="search"]{
+  flex:1 1 240px;min-width:180px;padding:.62rem .9rem;border:1px solid var(--line);
+  border-radius:10px;background:#fff;font-size:.94rem;color:var(--ink);
+}
+.filter-bar input[type="search"]:focus{border-color:var(--primary);}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.4rem .95rem;
+  font-size:.88rem;color:var(--ink-soft);cursor:pointer;font-weight:600;transition:all .18s;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark);}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff;}
+.filter-result{font-size:.86rem;color:var(--ink-soft);margin-bottom:1rem;}
+.empty-tip{display:none;padding:1rem;border:1px dashed var(--line);border-radius:10px;color:var(--ink-soft);background:#fff;}
+
+/* article list */
+.article-list{display:grid;gap:1rem;}
+.article-item{
+  display:grid;grid-template-columns:96px 1fr auto;gap:1.1rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;box-shadow:var(--shadow);transition:border-color .2s,transform .2s;
+}
+.article-item:hover{border-color:var(--primary);transform:translateX(3px);}
+.article-thumb{width:96px;aspect-ratio:1/1;border-radius:10px;object-fit:cover;background:var(--primary-light);}
+.article-item h3{margin:0 0 .35rem;font-size:1.02rem;color:var(--primary-dark);}
+.article-item p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+.article-actions{display:flex;flex-direction:column;gap:.45rem;align-items:flex-end;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:8px;padding:.3rem .7rem;
+  font-size:.82rem;cursor:pointer;color:var(--ink-soft);font-weight:700;white-space:nowrap;
+  transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--accent);color:var(--accent);}
+.mini-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);}
+.mini-btn.saved{background:var(--primary-light);border-color:var(--primary);color:var(--primary-dark);}
+
+/* table */
+.table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);}
+table{border-collapse:collapse;width:100%;min-width:520px;font-size:.92rem;}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line);}
+thead th{background:var(--primary-light);color:var(--primary-dark);font-weight:800;}
+tbody tr:hover{background:#f8fcfe;}
+tbody tr:last-child td{border-bottom:0;}
+
+/* faq */
+.faq-list{display:grid;gap:.8rem;max-width:900px;}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1.1rem;
+  box-shadow:var(--shadow);
+}
+details[open]{border-color:var(--primary);}
+summary{
+  cursor:pointer;font-weight:700;padding:.9rem 0;list-style:none;color:var(--primary-dark);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+summary::-webkit-details-marker{display:none;}
+summary::after{content:"+";color:var(--accent);font-size:1.25rem;line-height:1;font-weight:800;}
+details[open] summary::after{content:"–";}
+details p{margin:0 0 1rem;color:var(--ink-soft);font-size:.94rem;}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1.2rem;}
+.stat{background:#fff;border-radius:var(--radius);padding:1.3rem;text-align:center;border:1px solid var(--line);box-shadow:var(--shadow);}
+.stat b{display:block;font-size:clamp(1.5rem,1.2rem + 1.2vw,2.1rem);color:var(--primary-dark);font-variant-numeric:tabular-nums;}
+.stat span{font-size:.88rem;color:var(--ink-soft);}
+
+/* footer */
+.site-footer{background:#12495c;color:#c9e2ea;padding:2.4rem 0 1.2rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin:.2rem 0 .8rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem;}
+.site-footer a{color:#c9e2ea;}
+.site-footer a:hover{color:#ffd9c2;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.18);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+
+/* to-top */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.3rem;z-index:70;border:0;cursor:pointer;
+  background:var(--primary);color:#fff;border-radius:50%;width:46px;height:46px;
+  font-size:1.1rem;box-shadow:0 8px 20px rgba(18,73,92,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{transform:translateY(-3px);background:var(--primary-dark);}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .28s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,33,43,.55);z-index:100;
+  display:flex;align-items:center;justify-content:center;padding:1.2rem;
+  opacity:0;pointer-events:none;transition:opacity .25s;
+}
+.modal-mask.show{opacity:1;pointer-events:auto;}
+.modal{
+  background:#fff;border-radius:16px;max-width:480px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(18,33,43,.3);max-height:86vh;overflow-y:auto;
+}
+.modal h3{margin:0 0 .8rem;color:var(--primary-dark);}
+.modal p{font-size:.94rem;color:var(--ink-soft);}
+.modal-close{
+  border:0;background:var(--primary-light);color:var(--primary-dark);border-radius:8px;
+  padding:.45rem 1rem;cursor:pointer;font-weight:700;margin-top:.8rem;
+}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .site-nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;box-shadow:var(--shadow);}
+  .site-nav.open{display:block;}
+  .site-nav ul{flex-direction:column;padding:.6rem .9rem;}
+  .about-grid{grid-template-columns:1fr;}
+  .article-item{grid-template-columns:72px 1fr;grid-template-areas:"thumb content" ". actions";}
+  .article-thumb{width:72px;grid-area:thumb;}
+  .article-item .content{grid-area:content;}
+  .article-actions{grid-area:actions;flex-direction:row;align-items:center;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo">hd超级em肥耈计<span> · 量化评估</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">概述</a></li>
+        <li><a href="#pillars">核心口径</a></li>
+        <li><a href="#apply">应用场景</a></li>
+        <li><a href="#articles">资讯解读</a></li>
+        <li><a href="#params">参数对照</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="badge">hd超级em肥耈计官方站点</span>
+      <h1>hd超级em肥耈计：一套可复核的肥耈计指标体系</h1>
+      <p class="lead">以统一口径、分层权重与可追溯数据源为核心，hd超级em肥耈计把分散的评估要素整合为可对比、可复算的量化结果，服务于方案筛选、参数复核与长期跟踪。</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#pillars">查看核心口径</a>
+        <a class="btn btn-ghost" href="#faq">阅读常见问题</a>
+      </div>
+    </div>
+    <aside class="hero-card" aria-label="指标速览">
+      <h2>指标速览 · 2026年12月</h2>
+      <div class="metric-row"><span>口径版本</span><b>V4.2 稳定版</b></div>
+      <div class="metric-row"><span>权重层级</span><b>3 层 12 项</b></div>
+      <div class="metric-row"><span>样本更新周期</span><b>按周滚动</b></div>
+      <div class="metric-row"><span>复算覆盖率</span><b>98.6%</b></div>
+      <div class="metric-row"><span>结果可读区间</span><b>0 – 100</b></div>
+    </aside>
+  </div>
+</section>
+
+<section id="intro">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Overview</span>
+      <h2>什么是 hd超级em肥耈计</h2>
+      <p>hd超级em肥耈计是一套面向肥耈计相关对象的量化评估框架。它不追求单一结论，而是把基础数据、结构权重与稳定性修正放在同一张表里，让每一次评分都能被拆开、被追问、被复算。</p>
+    </div>
+    <div class="about-grid">
+      <div>
+        <p>在实际使用中，肥耈计的结果往往因为口径差异而难以横向对比。hd超级em肥耈计的做法是先锁定输入字段，再明确每一层的换算方式，最后才输出综合分值。这样做的直接好处是：同一批对象在不同时间点被评价时，变化来自数据本身，而不是来自规则漂移。</p>
+        <p>框架把评估拆成三层：底层是原始观测，中层是结构化换算，上层是权重合成。每一层都保留独立的中间结果，方便复核人员定位异常。对于需要长期跟踪的场景，hd超级em肥耈计还提供了版本对照功能，旧版本分数不会被覆盖，而是与新版本并列展示。</p>
+        <ul class="about-list">
+          <li><b>可追溯：</b>每条数据都标注来源与采集时点，避免来源不明的输入进入计算链路。</li>
+          <li><b>可拆分：</b>综合分可拆到单项与层级，支持逐项检查权重是否合理。</li>
+          <li><b>可对照：</b>版本化的口径记录让历史结果与当前结果并排呈现。</li>
+          <li><b>可复核：</b>提供完整的中间量输出，外部人员可独立完成一次复算。</li>
+        </ul>
+      </div>
+      <figure class="figure-card">
+        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=70" alt="hd超级em肥耈计指标看板与数据曲线展示" loading="lazy" width="900" height="600">
+        <figcaption>肥耈计评估看板示意：原始观测、层级换算与综合分值三条链路并列呈现。</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="pillars">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Pillars</span>
+      <h2>hd超级em肥耈计的核心口径</h2>
+      <p>口径决定结果的可信度。以下四个维度构成了肥耈计评估的主体结构，也是大多数场景下最常被复核的部分。</p>
+    </div>
+    <div class="card-grid">
+      <article class="card">
+        <span class="tag">基础观测</span>
+        <h3>输入字段的完整性</h3>
+        <p>hd超级em肥耈计首先检查输入字段是否齐全。缺项并不会被自动填补，而是以标记形式保留，并在综合分中体现为置信度下降。这保证了结果不会因为补齐操作而失真。</p>
+      </article>
+      <article class="card">
+        <span class="tag">结构权重</span>
+        <h3>层级权重的分配逻辑</h3>
+        <p>权重并非平均分配，而是按对结果的解释力分层设置。肥耈计的权重表公开可查，任何一次调整都会生成版本记录，便于追溯权重变化对总分的影响幅度。</p>
+      </article>
+      <article class="card">
+        <span class="tag">稳定性修正</span>
+        <h3>波动与异常的处理</h3>
+        <p>短期内剧烈变化的指标会进入稳定性修正环节。hd超级em肥耈计采用滑动窗口观察，对异常点标注而不直接删除，让使用者自行判断是否纳入长期趋势。</p>
+      </article>
+      <article class="card">
+        <span class="tag">结果表达</span>
+        <h3>分值与置信度的双输出</h3>
+        <p>综合分只回答“多少”，置信度回答“有多确定”。肥耈计把两者并列输出，避免把低置信度的结果当作确定结论使用，这在高频决策场景中尤为重要。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="apply">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Scenarios</span>
+      <h2>肥耈计的应用场景</h2>
+      <p>不同场景对肥耈计的要求并不相同：有的看重稳定性，有的看重响应速度，还有的需要跨版本对照。以下为典型用法。</p>
+    </div>
+    <div class="card-grid">
+      <article class="card">
+        <h3>方案筛选与初评</h3>
+        <p>在大量候选对象中快速分层，用 hd超级em肥耈计的基础分完成粗筛，再对进入短名单的对象做粒度更细的复核，避免在低价值对象上消耗评估资源。</p>
+      </article>
+      <article class="card">
+        <h3>参数复核与审计</h3>
+        <p>内部或外部审计时，肥耈计的中间量输出可以直接对照原始记录逐项比对，异常定位到具体输入字段，减少来回沟通成本。</p>
+      </article>
+      <article class="card">
+        <h3>长期趋势跟踪</h3>
+        <p>以周为单位滚动更新，观察同一对象在多个周期内的分值轨迹。稳定性修正会把短期噪声与真实变化区分开，帮助判断趋势是否成立。</p>
+      </article>
+      <article class="card">
+        <h3>跨版本对照分析</h3>
+        <p>口径升级后，旧结果不会失效。hd超级em肥耈计把历史版本与当前版本并列展示，便于分析规则变化对结果分布的整体影响。</p>
+      </article>
+    </div>
+    <div class="stats" style="margin-top:1.6rem">
+      <div class="stat"><b>3</b><span>评估层级</span></div>
+      <div class="stat"><b>12</b><span>核心字段</span></div>
+      <div class="stat"><b>98.6%</b><span>复算覆盖率</span></div>
+      <div class="stat"><b>4</b><span>版本记录</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="articles">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Insights</span>
+      <h2>肥耈计资讯与解读</h2>
+      <p>围绕 hd超级em肥耈计 的近期动态、口径说明与实践经验，可按标签筛选或直接搜索标题与摘要。</p>
+    </div>
+    <div class="filter-bar" role="search">
+      <input type="search" id="searchInput" placeholder="搜索标题、摘要或标签…" aria-label="搜索资讯">
+      <button class="chip active" data-filter="all">全部</button>
+      <button class="chip" data-filter="口径">口径</button>
+      <button class="chip" data-filter="案例">案例</button>
+      <button class="chip" data-filter="动态">动态</button>
+    </div>
+    <p class="filter-result" id="filterResult">当前显示 5 条资讯</p>
+    <p class="empty-tip" id="emptyTip">没有匹配的资讯，请尝试其他关键词或切换标签。</p>
+
+    <div class="article-list" id="articleList">
+      <article class="article-item" data-tags="口径" data-key="肥耈计 权重 版本 口径升级">
+        <img class="article-thumb" src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=300&q=70" alt="肥耈计权重版本升级的数据图表" loading="lazy" width="300" height="300">
+        <div class="content">
+          <h3>肥耈计 V4.2 权重表公开：层级分配更趋于集中</h3>
+          <p>新版把结构权重从 38% 上调至 43%，基础观测权重相应下调。调整后同一批对象的分差扩大，头部与中段的区分更明显，但低置信度样本的提示也更频繁。</p>
+        </div>
+        <div class="article-actions">
+          <button class="mini-btn like" data-count="36">赞 <span>36</span></button>
+          <button class="mini-btn save">收藏</button>
+        </div>
+      </article>
+
+      <article class="article-item" data-tags="案例" data-key="场景 初评 筛选 案例">
+        <img class="article-thumb" src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=300&q=70" alt="hd超级em肥耈计方案筛选流程示意" loading="lazy" width="300" height="300">
+        <div class="content">
+          <h3>一次完整的初评流程：从 320 个候选到 18 个入围</h3>
+          <p>先用 hd超级em肥耈计 的基础分完成粗筛，再用结构权重复核。值得注意的是，有 7 个对象在粗筛阶段排名靠前，但在稳定性修正环节被标注为波动过大。</p>
+        </div>
+        <div class="article-actions">
+          <button class="mini-btn like" data-count="24">赞 <span>24</span></button>
+          <button class="mini-btn save">收藏</button>
+        </div>
+      </article>
+
+      <article class="article-item" data-tags="动态" data-key="置信度 双输出 动态 发布">
+        <img class="article-thumb" src="https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?auto=format&fit=crop&w=300&q=70" alt="肥耈计分值与置信度并列输出的仪表界面" loading="lazy" width="300" height="300">
+        <div class="content">
+          <h3>双输出模式上线：分值与置信度不再混用</h3>
+          <p>此前部分使用者只关注综合分，忽略了置信度提示。新版把两项结果强制并列展示，并在置信度低于阈值时给出明确标记，以减少误用。</p>
+        </div>
+        <div class="article-actions">
+          <button class="mini-btn like" data-count="41">赞 <span>41</span></button>
+          <button class="mini-btn save">收藏</button>
+        </div>
+      </article>
+
+      <article class="article-item" data-tags="口径" data-key="异常点 滑动窗口 稳定性 处理">
+        <img class="article-thumb" src="https://images.unsplash.com/photo-1606185540834-d6e7483ee1a4?auto=format&fit=crop&w=300&q=70" alt="肥耈计异常点标记与滑动窗口处理示意" loading="lazy" width="300" height="300">
+        <div class="content">
+          <h3>异常点该不该删：hd超级em肥耈计的标注策略</h3>
+          <p>直接删除异常点会让结果看起来更平滑，但也会掩盖真实问题。当前策略只做标注并单独列出，综合分按原值计算，同时附带“含异常点”的提示，交由使用者判断。</p>
+        </div>
+        <div class="article-actions">
+          <button class="mini-btn like" data-count="19">赞 <span>19</span></button>
+          <button class="mini-btn save">收藏</button>
+        </div>
+      </article>
+
+      <article class="article-item" data-tags="案例 动态" data-key="长期跟踪 趋势 周度 更新">
+        <img class="article-thumb" src="https://images.unsplash.com/photo-1543286386-713bdd548da4?auto=format&fit=crop&w=300&q=70" alt="肥耈计长期趋势跟踪的周度数据折线" loading="lazy" width="300" height="300">
+        <div class="content">
+          <h3>连续 26 周跟踪复盘：哪些变化是噪声，哪些是趋势</h3>
+          <p>把周度分值放进滑动窗口后，约有三分之一的中期波动被判定为噪声。真正需要关注的是连续三周同向变化，以及在结构权重层级上同步发生位移的对象。</p>
+        </div>
+        <div class="article-actions">
+          <button class="mini-btn like" data-count="28">赞 <span>28</span></button>
+          <button class="mini-btn save">收藏</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="params">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Parameters</span>
+      <h2>肥耈计参数对照表</h2>
+      <p>以下为 hd超级em肥耈计 常用字段的对照说明，供复核时快速定位。</p>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <caption style="text-align:left;padding:.8rem 1rem;color:var(--ink-soft);font-size:.86rem">hd超级em肥耈计核心字段与用途对照</caption>
+        <thead>
+          <tr>
+            <th scope="col">字段</th>
+            <th scope="col">所属层级</th>
+            <th scope="col">取值范围</th>
+            <th scope="col">用途说明</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>基础观测完整度</td>
+            <td>基础观测</td>
+            <td>0% – 100%</td>
+            <td>反映输入字段的齐全程度，缺项会直接拉低置信度。</td>
+          </tr>
+          <tr>
+            <td>结构权重位移</td>
+            <td>结构权重</td>
+            <td>-1.0 – +1.0</td>
+            <td>衡量当前权重与基线权重的偏离幅度，用于版本对照。</td>
+          </tr>
+          <tr>
+            <td>波动系数</td>
+            <td>稳定性修正</td>
+            <td>0 – 9</td>
+          <td>在滑动窗口内计算稳定程度，超过阈值时标注异常点。</td>
+          </tr>
+          <tr>
+            <td>综合分</td>
+            <td>结果表达</td>
+            <td>0 – 100</td>
+            <td>三层合成后的主结果，需与置信度并列阅读。</td>
+          </tr>
+          <tr>
+            <td>置信度</td>
+            <td>结果表达</td>
+            <td>0% – 100%</td>
+            <td>说明结果可依赖程度，低于 60% 时建议补充观测。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">FAQ</span>
+      <h2>hd超级em肥耈计常见问题</h2>
+      <p>关于口径、版本、置信度与使用方式的集中回答。</p>
+    </div>
+    <div class="faq-list">
+      <details open>
+        <summary>hd超级em肥耈计 与普通评分表有什么区别？</summary>
+        <p>差别主要在可复核性。肥耈计保留每一层的中间量，综合分可以一路拆回原始字段；评分表通常只给出最终数字，难以定位分差来源。hd超级em肥耈计 的置信度输出也避免了“低质量输入得到高分”的误读。</p>
+      </details>
+      <details>
+        <summary>肥耈计的口径多久更新一次？</summary>
+        <p>常规调整以季度为节点，权重变化会在版本记录中完整留档。旧版本结果不会被覆盖，因此跨越版本的分析仍然可以对照进行。若出现结构性调整，会提前一版发布说明并保留过渡期。</p>
+      </details>
+      <details>
+        <summary>综合分很高但置信度很低，应该怎么处理？</summary>
+        <p>这种情况通常意味着输入字段存在缺项或短期波动过大。建议先补充观测数据，再重新计算；在补齐之前，不宜把该结果用于硬性决策。hd超级em肥耈计 的双输出设计正是为了提示这种情形。</p>
+      </details>
+      <details>
+        <summary>异常点会被自动剔除吗？</summary>
+        <p>不会。异常点只做标注，并在列表中单独显示，综合分仍按原值计算。这样处理是为了保留问题线索，同时用“含异常点”的提示提醒使用者注意数据质量。</p>
+      </details>
+      <details>
+        <summary>如何参与肥耈计的结果复核？</summary>
+        <p>复核需要拿到完整的中间量输出与原始记录对照表。推荐先核对基础观测完整度，再看结构权重位移，最后检查波动系数。顺序固定后，绝大多数争议点都能在一次复核中定位。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>hd超级em肥耈计</h3>
+        <p style="font-size:.9rem;margin:0">以统一口径与可追溯数据源为核心，提供肥耈计量化评估、参数对照与版本管理能力。内容用于方法说明与实践参考。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#intro">指标概述</a></li>
+          <li><a href="#pillars">核心口径</a></li>
+          <li><a href="#apply">应用场景</a></li>
+          <li><a href="#params">参数对照</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>快速入口</h3>
+        <ul>
+          <li><a href="#articles">资讯解读</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><button class="mini-btn" id="shareBtn" style="margin-top:.2rem">复制页面链接</button></li>
+          <li><button class="mini-btn" id="aboutBtn" style="margin-top:.2rem">关于本站</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 hd超级em肥耈计 · 肥耈计量化评估</span>
+      <span>页面更新：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="aboutMask" role="dialog" aria-modal="true" aria-labelledby="aboutTitle">
+  <div class="modal">
+    <h3 id="aboutTitle">关于 hd超级em肥耈计</h3>
+    <p>本页为 hd超级em肥耈计 方法说明与实践参考站点，专注肥耈计指标体系的口径固定、层级换算与版本对照。所有示例数据用于演示评估流程，实际使用时请以自身数据源为准。</p>
+    <p>站点保持季度更新节奏，口径变更均以版本记录形式公开。</p>
+    <button class="modal-close" id="aboutClose">关闭</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle=document.getElementById('navToggle');
+  var nav=document.getElementById('siteNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var searchInput=document.getElementById('searchInput');
+  var chips=document.querySelectorAll('.chip');
+  var items=document.querySelectorAll('.article-item');
+  var resultText=document.getElementById('filterResult');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    items.forEach(function(item){
+      var tags=item.getAttribute('data-tags')||'';
+      var key=((item.getAttribute('data-key')||'')+' '+item.textContent).toLowerCase();
+      var tagOk=(currentFilter==='all')||tags.indexOf(currentFilter)>-1;
+      var kwOk=!kw||key.indexOf(kw)>-1;
+      var visible=tagOk&&kwOk;
+      item.style.display=visible?'':'none';
+      if(visible)shown++;
+    });
+    resultText.textContent='当前显示 '+shown+' 条资讯';
+    emptyTip.style.display=shown?'none':'block';
+  }
+  searchInput.addEventListener('input',applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var n=parseInt(span.textContent,10)||0;
+      if(btn.classList.contains('liked')){
+        span.textContent=String(Math.max(0,n-1));
+        btn.classList.remove('liked');
+        showToast('已取消点赞');
+      }else{
+        span.textContent=String(n+1);
+        btn.classList.add('liked');
+        showToast('感谢点赞');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('saved');
+      btn.textContent=on?'已收藏':'收藏';
+      showToast(on?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1800);
+  }
+
+  /* 复制链接 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      },function(){
+        fallbackCopy(url);
+      });
+    }else{
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta=document.createElement('textarea');
+    ta.value=text;ta.style.position='fixed';ta.style.opacity='0';
+    document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');showToast('页面链接已复制');}
+    catch(e){showToast('复制失败，请手动复制地址栏');}
+    document.body.removeChild(ta);
+  }
+
+  /* 关于弹窗 */
+  var aboutMask=document.getElementById('aboutMask');
+  document.getElementById('aboutBtn').addEventListener('click',function(){
+    aboutMask.classList.add('show');
+    document.getElementById('aboutClose').focus();
+  });
+  document.getElementById('aboutClose').addEventListener('click',function(){
+    aboutMask.classList.remove('show');
+  });
+  aboutMask.addEventListener('click',function(e){
+    if(e.target===aboutMask)aboutMask.classList.remove('show');
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape')aboutMask.classList.remove('show');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections=document.querySelectorAll('section[id]');
+  var navLinks=document.querySelectorAll('.site-nav a');
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){
+        navLinks.forEach(function(a){
+          a.classList.toggle('active',a.getAttribute('href')==='#'+en.target.id);
+        });
+      }
+    });
+  },{rootMargin:'-45% 0px -50% 0px'});
+  sections.forEach(function(s){io.observe(s);});
+})();
+</script>
+</body>
+</html>
